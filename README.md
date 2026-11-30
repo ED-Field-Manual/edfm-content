@@ -23,7 +23,7 @@ This archive intentionally does **not** include:
 
 ## Export details
 
-- Exported at UTC: `November 29, 2026 at 07:00:31 UTC`
+- Exported at UTC: `November 30, 2026 at 07:00:31 UTC`
 - Page count: `982`
 - Format: current MediaWiki wikitext, one page per `.wiki` file
 
