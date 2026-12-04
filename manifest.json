@@ -1,5 +1,5 @@
 {
-  "exported_at_utc": "December 3, 2026 at 07:00:31 UTC",
+  "exported_at_utc": "December 4, 2026 at 07:00:38 UTC",
   "source_api": "https://edfieldmanual.com/api.php",
   "export_type": "current public wikitext only",
   "excluded": [
@@ -1875,8 +1875,8 @@
       "title": "Main Page",
       "ns": 0,
       "pageid": 1,
-      "rev_id": 10434,
-      "timestamp": "2026-12-01T19:00:59Z",
+      "rev_id": 10575,
+      "timestamp": "2026-12-03T17:27:45Z",
       "fullurl": "https://edfieldmanual.com/",
       "path": "pages/Main/Main Page.wiki"
     },
@@ -5286,8 +5286,8 @@
       "title": "Template:GalNet Archive",
       "ns": 10,
       "pageid": 736,
-      "rev_id": 10542,
-      "timestamp": "2026-12-03T07:00:02Z",
+      "rev_id": 10617,
+      "timestamp": "2026-12-04T07:00:03Z",
       "fullurl": "https://edfieldmanual.com/wiki/Template:GalNet_Archive",
       "path": "pages/Template/Template__GalNet Archive.wiki"
     },
@@ -5295,8 +5295,8 @@
       "title": "Template:GalNet Latest",
       "ns": 10,
       "pageid": 735,
-      "rev_id": 10412,
-      "timestamp": "2026-12-01T12:20:02Z",
+      "rev_id": 10569,
+      "timestamp": "2026-12-03T16:20:02Z",
       "fullurl": "https://edfieldmanual.com/wiki/Template:GalNet_Latest",
       "path": "pages/Template/Template__GalNet Latest.wiki"
     },
@@ -5349,8 +5349,8 @@
       "title": "Template:Homepage Recent Updates",
       "ns": 10,
       "pageid": 738,
-      "rev_id": 10437,
-      "timestamp": "2026-12-01T19:51:21Z",
+      "rev_id": 10577,
+      "timestamp": "2026-12-03T17:51:51Z",
       "fullurl": "https://edfieldmanual.com/wiki/Template:Homepage_Recent_Updates",
       "path": "pages/Template/Template__Homepage Recent Updates.wiki"
     },

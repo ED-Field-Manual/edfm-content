@@ -3,8 +3,8 @@ EDFM current-content archive export.
 Title: Main Page
 Namespace: 0
 Page ID: 1
-Revision ID: 10434
-Timestamp: 2026-12-01T19:00:59Z
+Revision ID: 10575
+Timestamp: 2026-12-03T17:27:45Z
 Source URL: https://edfieldmanual.com/
 This is current wikitext only; no revision history, user database, logs, deleted pages, or private data are included.
 -->
@@ -20,23 +20,19 @@ __NOTOC__
 <div class="edfm-home-hero-text">''Scientia Practica Omnibus'' — practical knowledge for all.</div>
 </div>
 
-== Shutdown Announcement ==
+== The journey continues! ==
 
-It genuinely hurts to make this announcement, but after giving it some thought, I've decided it's time to bring the Elite Dangerous Field Manual (EDFM) to a close. The website will be taken offline on January 1, 2027.
+I'm happy to announce that someone I trust has stepped forward to take over EDFM! The website will no longer be shutting down on January 1st as originally planned.
 
-EDFM was a passion project that I enjoyed working on, but the reality is that I no longer play Elite Dangerous, and I have several other major projects that need my time and attention. As much as I'd like to keep everything going, I have to prioritize where I dedicate my time.
+Over the next few days, we'll be working on transferring ownership and migrating the website to its new home. There may be some temporary downtime during this process, but rest assured, we'll get the site back up and operational as soon as possible.
 
-That doesn't mean EDFM has to disappear entirely. The project's source code, along with all the guides and information published on the website, has been preserved across the two GitHub repositories.
+You won't need to do anything on your end. If you have an existing account, we plan to preserve your account and its associated data throughout the transfer.
 
-Anyone interested in picking up where I left off is more than welcome to download or fork the repositories, host EDFM on their own server, and continue developing it. I'll also provide a sanitized database schema upon request so you won't have to recreate the database structure from scratch. I've tried to make the process as straightforward as possible for anyone interested in carrying the project forward.
+While my time working on EDFM is coming to an end, I'm genuinely happy to see the project continue rather than disappear entirely. I'm looking forward to seeing where its new owner takes it.
 
-I'm also willing to transfer ownership of the edfieldmanual.com domain if someone would like to carry the project forward. If you're interested, please reach out to me at [mailto:contact@edfieldmanual.com contact@edfieldmanual.com] before January 1.
+Thank you for your patience during the transition and for supporting EDFM since its launch.
 
-To everyone who has used EDFM, offered feedback, or supported the project in any way, thank you. Although EDFM hasn't been around for long, I'm glad I had the opportunity to create something for the Elite Dangerous community, and I'd love to see someone give it a second life.
-
-Until then, fly safe, Commanders. o7
-
-<div class="edfm-home-jump" role="navigation" aria-label="Homepage sections">
+Fly safe, Commanders. o7<div class="edfm-home-jump" role="navigation" aria-label="Homepage sections">
 <div class="edfm-home-jump-item">[[#Start here|01 START HERE]]</div>
 <div class="edfm-home-jump-item">[[#Browse by topic|02 BROWSE BY TOPIC]]</div>
 <div class="edfm-home-jump-item">[[#News and updates|03 NEWS &amp; UPDATES]]</div>
