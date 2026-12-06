@@ -1,0 +1,13 @@
+<!--
+EDFM current-content archive export.
+Title: File:Frontier News - sneak-first-look-faulcon-delacys-copperhead.jpg
+Namespace: 6
+Page ID: 1013
+Revision ID: 10696
+Timestamp: 2026-12-05T09:17:05Z
+Source URL: https://edfieldmanual.com/wiki/File:Frontier_News_-_sneak-first-look-faulcon-delacys-copperhead.jpg
+This is current wikitext only; no revision history, user database, logs, deleted pages, or private data are included.
+-->
+
+== Summary ==
+Frontier Developments article preview image for the auto-updating news module.

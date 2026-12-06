@@ -1,5 +1,5 @@
 {
-  "exported_at_utc": "December 5, 2026 at 07:00:37 UTC",
+  "exported_at_utc": "December 6, 2026 at 07:00:43 UTC",
   "source_api": "https://edfieldmanual.com/api.php",
   "export_type": "current public wikitext only",
   "excluded": [
@@ -24,7 +24,7 @@
     "14": "Category",
     "828": "Module"
   },
-  "page_count": 982,
+  "page_count": 983,
   "pages": [
     {
       "title": "AX Missile Rack",
@@ -4410,6 +4410,15 @@
       "path": "pages/File/File__Frontier News - september-2026-dev-log-law-disorder-first-details-anaconda-mk-ii-revea.jpg.wiki"
     },
     {
+      "title": "File:Frontier News - sneak-first-look-faulcon-delacys-copperhead.jpg",
+      "ns": 6,
+      "pageid": 1013,
+      "rev_id": 10696,
+      "timestamp": "2026-12-05T09:17:05Z",
+      "fullurl": "https://edfieldmanual.com/wiki/File:Frontier_News_-_sneak-first-look-faulcon-delacys-copperhead.jpg",
+      "path": "pages/File/File__Frontier News - sneak-first-look-faulcon-delacys-copperhead.jpg.wiki"
+    },
+    {
       "title": "File:Frutexa Acus-Emerald.png",
       "ns": 6,
       "pageid": 918,
@@ -5268,8 +5277,8 @@
       "title": "Template:Frontier News",
       "ns": 10,
       "pageid": 296,
-      "rev_id": 10114,
-      "timestamp": "2026-11-27T09:17:06Z",
+      "rev_id": 10697,
+      "timestamp": "2026-12-05T09:17:06Z",
       "fullurl": "https://edfieldmanual.com/wiki/Template:Frontier_News",
       "path": "pages/Template/Template__Frontier News.wiki"
     },
@@ -5286,8 +5295,8 @@
       "title": "Template:GalNet Archive",
       "ns": 10,
       "pageid": 736,
-      "rev_id": 10689,
-      "timestamp": "2026-12-05T07:00:03Z",
+      "rev_id": 10763,
+      "timestamp": "2026-12-06T07:00:03Z",
       "fullurl": "https://edfieldmanual.com/wiki/Template:GalNet_Archive",
       "path": "pages/Template/Template__GalNet Archive.wiki"
     },
