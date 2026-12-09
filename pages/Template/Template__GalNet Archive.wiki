@@ -3,14 +3,20 @@ EDFM current-content archive export.
 Title: Template:GalNet Archive
 Namespace: 10
 Page ID: 736
-Revision ID: 10907
-Timestamp: 2026-12-08T07:00:02Z
+Revision ID: 10980
+Timestamp: 2026-12-09T07:00:02Z
 Source URL: https://edfieldmanual.com/wiki/Template:GalNet_Archive
 This is current wikitext only; no revision history, user database, logs, deleted pages, or private data are included.
 -->
 
 <noinclude>This template is generated automatically by the EDFM GalNet updater. Manual edits will be replaced.</noinclude><includeonly><div class="edfm-galnet-panel edfm-galnet-panel-archive">
 <div class="edfm-galnet-archive-list">
+<div class="edfm-galnet-archive-entry">
+<div class="edfm-galnet-date">08 DEC 3312</div>
+<div class="edfm-galnet-headline">[https://community.elitedangerous.com/galnet/uid/6b16e24c3fd1e101db01fc5c Faulcon DeLacy Reveals ‘Cargo Runner’ Copperhead]</div>
+<div class="edfm-galnet-summary">In a surprise unveiling, Faulcon DeLacy announced the arrival of their new medium-class cargo ship – the Copperhead. Offering a unique role in the manufacturer’s roster, the Copperhead is designed to carry urgent cargo through hostile environments and avoid detection by criminal elements. “In this post-xeno war era, criminal elements…</div>
+<div class="edfm-galnet-source">[https://community.elitedangerous.com/galnet/uid/6b16e24c3fd1e101db01fc5c Read the official GalNet transmission]</div>
+</div>
 <div class="edfm-galnet-archive-entry">
 <div class="edfm-galnet-date">03 DEC 3312</div>
 <div class="edfm-galnet-headline">[https://community.elitedangerous.com/galnet/uid/6b1182837a68d6de3e0d1c18 Sandra’s Workshop Asks for Festive Gift Couriers]</div>
@@ -95,12 +101,6 @@ This is current wikitext only; no revision history, user database, logs, deleted
 <div class="edfm-galnet-summary">Brewer Corporation is manufacturing what it calls 'jump satellites' to enable more fleet carriers to target a system with no planetary bodies. Under existing circumstances, only one fleet carrier can remain stationary in a system of this type, preventing other carriers from targeting and continuing their journey. "It's especially…</div>
 <div class="edfm-galnet-source">[https://community.elitedangerous.com/galnet/uid/6ac76bd25a08fecdfd02ad64 Read the official GalNet transmission]</div>
 </div>
-<div class="edfm-galnet-archive-entry">
-<div class="edfm-galnet-date">08 OCT 3312</div>
-<div class="edfm-galnet-headline">[https://community.elitedangerous.com/galnet/uid/6ac76a86aaee74001a0b2e73 Prison Ship Break Subdued in Redonesses]</div>
-<div class="edfm-galnet-summary">The Independent Detention Foundation has thanked independent pilots who protected convict recovery efforts in the Redonesses system. EVE-597 is back under Foundation control and all convicts on board been secured. Local system security also reported that the vast majority of escaped prisoners had been recovered and returned to custody…</div>
-<div class="edfm-galnet-source">[https://community.elitedangerous.com/galnet/uid/6ac76a86aaee74001a0b2e73 Read the official GalNet transmission]</div>
 </div>
-</div>
-<div class="edfm-galnet-footer">Source: Official GalNet / Frontier Developments. Cached locally; last checked 08 Dec 2026 07:00 UTC.</div>
+<div class="edfm-galnet-footer">Source: Official GalNet / Frontier Developments. Cached locally; last checked 09 Dec 2026 07:00 UTC.</div>
 </div></includeonly>
