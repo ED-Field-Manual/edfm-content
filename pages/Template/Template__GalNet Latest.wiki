@@ -3,8 +3,8 @@ EDFM current-content archive export.
 Title: Template:GalNet Latest
 Namespace: 10
 Page ID: 735
-Revision ID: 11005
-Timestamp: 2026-12-09T15:20:02Z
+Revision ID: 11068
+Timestamp: 2026-12-10T11:20:03Z
 Source URL: https://edfieldmanual.com/wiki/Template:GalNet_Latest
 This is current wikitext only; no revision history, user database, logs, deleted pages, or private data are included.
 -->
@@ -13,18 +13,18 @@ This is current wikitext only; no revision history, user database, logs, deleted
 <div class="edfm-galnet-marquee-window" aria-label="Latest GalNet transmissions">
 <div class="edfm-galnet-marquee-track-v2">
 <span class="edfm-galnet-marquee-segment">
+<span class="edfm-galnet-ticker-item"><span class="edfm-galnet-date">10 DEC 3312</span><span class="edfm-galnet-headline">[https://community.elitedangerous.com/galnet/uid/6b1a7cd2e3253945b209daf6 Thrillseeker Summons ‘Revvvolution Party’ to Kali System]</span><span class="edfm-galnet-summary">A notorious stunt performer has attracted interest following the announcement of a ‘Revvvolution Party’ in the Kali system. MaxiThrillSeeker55 –…</span></span>
 <span class="edfm-galnet-ticker-item"><span class="edfm-galnet-date">09 DEC 3312</span><span class="edfm-galnet-headline">[https://community.elitedangerous.com/galnet/uid/6b1833bb16ca848a9a05f8d9 Pilots’ Federation Announces Overhaul of Legal System]</span><span class="edfm-galnet-summary">An overhaul of criminal investigation has been jointly announced by the Pilots’ Federation and the Bureau of Galactic Legal Affairs. The Bureau has…</span></span>
 <span class="edfm-galnet-ticker-item"><span class="edfm-galnet-date">08 DEC 3312</span><span class="edfm-galnet-headline">[https://community.elitedangerous.com/galnet/uid/6b16e24c3fd1e101db01fc5c Faulcon DeLacy Reveals ‘Cargo Runner’ Copperhead]</span><span class="edfm-galnet-summary">In a surprise unveiling, Faulcon DeLacy announced the arrival of their new medium-class cargo ship – the Copperhead. Offering a unique role in the…</span></span>
 <span class="edfm-galnet-ticker-item"><span class="edfm-galnet-date">03 DEC 3312</span><span class="edfm-galnet-headline">[https://community.elitedangerous.com/galnet/uid/6b1182837a68d6de3e0d1c18 Sandra’s Workshop Asks for Festive Gift Couriers]</span><span class="edfm-galnet-summary">The CEO of leading children’s toy manufacturer Sandra’s Workshop has once again requested help with parcel deliveries. Sandra Corrs, the much-loved…</span></span>
 <span class="edfm-galnet-ticker-item"><span class="edfm-galnet-date">01 DEC 3312</span><span class="edfm-galnet-headline">[https://community.elitedangerous.com/galnet/uid/6b0ea66f09cc10345f0806f2 Superpowers, Pilots’ Federation Confirm Data Breach]</span><span class="edfm-galnet-summary">In a rare public statement, the Pilots’ Federation has confirmed claims by Lady Zi of a classified data breach. Chief Security Officer Clarence Van…</span></span>
-<span class="edfm-galnet-ticker-item"><span class="edfm-galnet-date">26 NOV 3312</span><span class="edfm-galnet-headline">[https://community.elitedangerous.com/galnet/uid/6b06f7d0c28c47dce104d7b3 Lady Zi Threatens ‘Reset of Social Order’]</span><span class="edfm-galnet-summary">The criminal figurehead Lady Zi has released a new statement via hacked newsfeeds in Shinrarta Dezhra. Having recently instigated conflicts in the…</span></span>
 </span>
 <span class="edfm-galnet-marquee-segment" aria-hidden="true">
+<span class="edfm-galnet-ticker-item"><span class="edfm-galnet-date">10 DEC 3312</span><span class="edfm-galnet-headline">[https://community.elitedangerous.com/galnet/uid/6b1a7cd2e3253945b209daf6 Thrillseeker Summons ‘Revvvolution Party’ to Kali System]</span><span class="edfm-galnet-summary">A notorious stunt performer has attracted interest following the announcement of a ‘Revvvolution Party’ in the Kali system. MaxiThrillSeeker55 –…</span></span>
 <span class="edfm-galnet-ticker-item"><span class="edfm-galnet-date">09 DEC 3312</span><span class="edfm-galnet-headline">[https://community.elitedangerous.com/galnet/uid/6b1833bb16ca848a9a05f8d9 Pilots’ Federation Announces Overhaul of Legal System]</span><span class="edfm-galnet-summary">An overhaul of criminal investigation has been jointly announced by the Pilots’ Federation and the Bureau of Galactic Legal Affairs. The Bureau has…</span></span>
 <span class="edfm-galnet-ticker-item"><span class="edfm-galnet-date">08 DEC 3312</span><span class="edfm-galnet-headline">[https://community.elitedangerous.com/galnet/uid/6b16e24c3fd1e101db01fc5c Faulcon DeLacy Reveals ‘Cargo Runner’ Copperhead]</span><span class="edfm-galnet-summary">In a surprise unveiling, Faulcon DeLacy announced the arrival of their new medium-class cargo ship – the Copperhead. Offering a unique role in the…</span></span>
 <span class="edfm-galnet-ticker-item"><span class="edfm-galnet-date">03 DEC 3312</span><span class="edfm-galnet-headline">[https://community.elitedangerous.com/galnet/uid/6b1182837a68d6de3e0d1c18 Sandra’s Workshop Asks for Festive Gift Couriers]</span><span class="edfm-galnet-summary">The CEO of leading children’s toy manufacturer Sandra’s Workshop has once again requested help with parcel deliveries. Sandra Corrs, the much-loved…</span></span>
 <span class="edfm-galnet-ticker-item"><span class="edfm-galnet-date">01 DEC 3312</span><span class="edfm-galnet-headline">[https://community.elitedangerous.com/galnet/uid/6b0ea66f09cc10345f0806f2 Superpowers, Pilots’ Federation Confirm Data Breach]</span><span class="edfm-galnet-summary">In a rare public statement, the Pilots’ Federation has confirmed claims by Lady Zi of a classified data breach. Chief Security Officer Clarence Van…</span></span>
-<span class="edfm-galnet-ticker-item"><span class="edfm-galnet-date">26 NOV 3312</span><span class="edfm-galnet-headline">[https://community.elitedangerous.com/galnet/uid/6b06f7d0c28c47dce104d7b3 Lady Zi Threatens ‘Reset of Social Order’]</span><span class="edfm-galnet-summary">The criminal figurehead Lady Zi has released a new statement via hacked newsfeeds in Shinrarta Dezhra. Having recently instigated conflicts in the…</span></span>
 </span>
 </div>
 </div>

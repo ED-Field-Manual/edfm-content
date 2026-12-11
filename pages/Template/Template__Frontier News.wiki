@@ -3,8 +3,8 @@ EDFM current-content archive export.
 Title: Template:Frontier News
 Namespace: 10
 Page ID: 296
-Revision ID: 10697
-Timestamp: 2026-12-05T09:17:06Z
+Revision ID: 11061
+Timestamp: 2026-12-10T09:17:06Z
 Source URL: https://edfieldmanual.com/wiki/Template:Frontier_News
 This is current wikitext only; no revision history, user database, logs, deleted pages, or private data are included.
 -->
@@ -12,6 +12,14 @@ This is current wikitext only; no revision history, user database, logs, deleted
 <noinclude>This template is generated automatically by the Frontier news updater. Manual edits will be replaced.</noinclude><includeonly><div class="edfm-home-news edfm-frontier-news">
 <div class="edfm-news-feature-grid">
 <div class="edfm-news-card edfm-news-card-primary">
+<div class="edfm-news-card-art edfm-news-card-art-image">[[File:Frontier News - copperhead-available-now-arx-early-access.jpg|640px|frameless|alt=Copperhead – Available Now Via ARX Early Access ]]</div>
+<div class="edfm-news-card-body">
+<div class="edfm-news-meta">9 Dec 2026 · Frontier Developments</div>
+<div class="edfm-news-title">[https://www.elitedangerous.com/news/copperhead-available-now-arx-early-access Copperhead – Available Now Via ARX Early Access ]</div>
+<div class="edfm-news-summary">Faulcon DeLacy’s Copperhead is now available in Elite Dangerous via ARX Early Access!</div>
+</div>
+</div>
+<div class="edfm-news-card">
 <div class="edfm-news-card-art edfm-news-card-art-image">[[File:Frontier News - sneak-first-look-faulcon-delacys-copperhead.jpg|640px|frameless|alt=Sneak a First Look at Faulcon DeLacy's Copperhead]]</div>
 <div class="edfm-news-card-body">
 <div class="edfm-news-meta">4 Dec 2026 · Frontier Developments</div>
@@ -25,14 +33,6 @@ This is current wikitext only; no revision history, user database, logs, deleted
 <div class="edfm-news-meta">26 Nov 2026 · Frontier Developments</div>
 <div class="edfm-news-title">[https://www.elitedangerous.com/news/elite-dangerous-november-dev-log-2026-copperhead-first-visuals-law-disorder Elite Dangerous: November Dev Log 2026 | Copperhead & First Visuals of Law & Disorder]</div>
 <div class="edfm-news-summary">Welcome to November's Dev Log. We've got lots to pack into this one, including your first look at some of the new UI bringing Law & Disorder to the galaxy on 9 December.</div>
-</div>
-</div>
-<div class="edfm-news-card">
-<div class="edfm-news-card-art edfm-news-card-art-image">[[File:Frontier News - anaconda-mk-ii-available-now-arx-early-access.jpg|640px|frameless|alt=Anaconda MK II – Available Now Via ARX Early Access ]]</div>
-<div class="edfm-news-card-body">
-<div class="edfm-news-meta">20 Oct 2026 · Frontier Developments</div>
-<div class="edfm-news-title">[https://www.elitedangerous.com/news/anaconda-mk-ii-available-now-arx-early-access Anaconda MK II – Available Now Via ARX Early Access ]</div>
-<div class="edfm-news-summary">Faulcon DeLacy’s legend reborn, the Anaconda MK II is now available in Elite Dangerous via ARX Early Access! </div>
 </div>
 </div>
 </div>

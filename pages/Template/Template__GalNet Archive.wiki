@@ -3,14 +3,20 @@ EDFM current-content archive export.
 Title: Template:GalNet Archive
 Namespace: 10
 Page ID: 736
-Revision ID: 11053
-Timestamp: 2026-12-10T07:00:03Z
+Revision ID: 11128
+Timestamp: 2026-12-11T07:00:03Z
 Source URL: https://edfieldmanual.com/wiki/Template:GalNet_Archive
 This is current wikitext only; no revision history, user database, logs, deleted pages, or private data are included.
 -->
 
 <noinclude>This template is generated automatically by the EDFM GalNet updater. Manual edits will be replaced.</noinclude><includeonly><div class="edfm-galnet-panel edfm-galnet-panel-archive">
 <div class="edfm-galnet-archive-list">
+<div class="edfm-galnet-archive-entry">
+<div class="edfm-galnet-date">10 DEC 3312</div>
+<div class="edfm-galnet-headline">[https://community.elitedangerous.com/galnet/uid/6b1a7cd2e3253945b209daf6 Thrillseeker Summons ‘Revvvolution Party’ to Kali System]</div>
+<div class="edfm-galnet-summary">A notorious stunt performer has attracted interest following the announcement of a ‘Revvvolution Party’ in the Kali system. MaxiThrillSeeker55 – real name Bobby Tuck – is currently under house arrest at Kolmogorov City. But, as Vox Galactica reports, interstellar social streams were ready for the next spotlight item. “Love the positive…</div>
+<div class="edfm-galnet-source">[https://community.elitedangerous.com/galnet/uid/6b1a7cd2e3253945b209daf6 Read the official GalNet transmission]</div>
+</div>
 <div class="edfm-galnet-archive-entry">
 <div class="edfm-galnet-date">09 DEC 3312</div>
 <div class="edfm-galnet-headline">[https://community.elitedangerous.com/galnet/uid/6b1833bb16ca848a9a05f8d9 Pilots’ Federation Announces Overhaul of Legal System]</div>
@@ -95,12 +101,6 @@ This is current wikitext only; no revision history, user database, logs, deleted
 <div class="edfm-galnet-summary">Independent pilots rallied to provide Brewer Corp with the necessary commodities to release its new 'jump satellites' on schedule. The hardware - a highly modified version of the nav beacon - emits a signal which fleet carrier computers can target, avoiding bottlenecks in systems where no planetary bodies are present. "We're extremely…</div>
 <div class="edfm-galnet-source">[https://community.elitedangerous.com/galnet/uid/6ad0940d0869dac50b014566 Read the official GalNet transmission]</div>
 </div>
-<div class="edfm-galnet-archive-entry">
-<div class="edfm-galnet-date">13 OCT 3312</div>
-<div class="edfm-galnet-headline">[https://community.elitedangerous.com/galnet/uid/6acdfb9fb8ed93e42e052ad2 Three Prisoners Missing Following Recent Breakout]</div>
-<div class="edfm-galnet-summary">The Independent Detention Foundation has confirmed that three maximum security prisoners evaded recapture following the breakout in Redonesses. Despite system authority attempts to elicit information from the Clan of Redonesses faction, the whereabouts of the three fugitives remains unclear. A spokesperson for The Independent Detention…</div>
-<div class="edfm-galnet-source">[https://community.elitedangerous.com/galnet/uid/6acdfb9fb8ed93e42e052ad2 Read the official GalNet transmission]</div>
 </div>
-</div>
-<div class="edfm-galnet-footer">Source: Official GalNet / Frontier Developments. Cached locally; last checked 10 Dec 2026 07:00 UTC.</div>
+<div class="edfm-galnet-footer">Source: Official GalNet / Frontier Developments. Cached locally; last checked 11 Dec 2026 07:00 UTC.</div>
 </div></includeonly>

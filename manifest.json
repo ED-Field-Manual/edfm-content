@@ -1,5 +1,5 @@
 {
-  "exported_at_utc": "December 10, 2026 at 07:00:27 UTC",
+  "exported_at_utc": "December 11, 2026 at 07:00:28 UTC",
   "source_api": "https://edfieldmanual.com/api.php",
   "export_type": "current public wikitext only",
   "excluded": [
@@ -24,7 +24,7 @@
     "14": "Category",
     "828": "Module"
   },
-  "page_count": 983,
+  "page_count": 984,
   "pages": [
     {
       "title": "AX Missile Rack",
@@ -4320,6 +4320,15 @@
       "path": "pages/File/File__Frontier News - beneath-surface-your-first-look-rhino.jpg.wiki"
     },
     {
+      "title": "File:Frontier News - copperhead-available-now-arx-early-access.jpg",
+      "ns": 6,
+      "pageid": 1014,
+      "rev_id": 11060,
+      "timestamp": "2026-12-10T09:17:05Z",
+      "fullurl": "https://edfieldmanual.com/wiki/File:Frontier_News_-_copperhead-available-now-arx-early-access.jpg",
+      "path": "pages/File/File__Frontier News - copperhead-available-now-arx-early-access.jpg.wiki"
+    },
+    {
       "title": "File:Frontier News - discover-nomad.png",
       "ns": 6,
       "pageid": 291,
@@ -5277,8 +5286,8 @@
       "title": "Template:Frontier News",
       "ns": 10,
       "pageid": 296,
-      "rev_id": 10697,
-      "timestamp": "2026-12-05T09:17:06Z",
+      "rev_id": 11061,
+      "timestamp": "2026-12-10T09:17:06Z",
       "fullurl": "https://edfieldmanual.com/wiki/Template:Frontier_News",
       "path": "pages/Template/Template__Frontier News.wiki"
     },
@@ -5295,8 +5304,8 @@
       "title": "Template:GalNet Archive",
       "ns": 10,
       "pageid": 736,
-      "rev_id": 11053,
-      "timestamp": "2026-12-10T07:00:03Z",
+      "rev_id": 11128,
+      "timestamp": "2026-12-11T07:00:03Z",
       "fullurl": "https://edfieldmanual.com/wiki/Template:GalNet_Archive",
       "path": "pages/Template/Template__GalNet Archive.wiki"
     },
@@ -5304,8 +5313,8 @@
       "title": "Template:GalNet Latest",
       "ns": 10,
       "pageid": 735,
-      "rev_id": 11005,
-      "timestamp": "2026-12-09T15:20:02Z",
+      "rev_id": 11068,
+      "timestamp": "2026-12-10T11:20:03Z",
       "fullurl": "https://edfieldmanual.com/wiki/Template:GalNet_Latest",
       "path": "pages/Template/Template__GalNet Latest.wiki"
     },
