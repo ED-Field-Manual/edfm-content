@@ -3,14 +3,20 @@ EDFM current-content archive export.
 Title: Template:GalNet Archive
 Namespace: 10
 Page ID: 736
-Revision ID: 11557
-Timestamp: 2026-12-17T07:00:02Z
+Revision ID: 11630
+Timestamp: 2026-12-18T07:00:03Z
 Source URL: https://edfieldmanual.com/wiki/Template:GalNet_Archive
 This is current wikitext only; no revision history, user database, logs, deleted pages, or private data are included.
 -->
 
 <noinclude>This template is generated automatically by the EDFM GalNet updater. Manual edits will be replaced.</noinclude><includeonly><div class="edfm-galnet-panel edfm-galnet-panel-archive">
 <div class="edfm-galnet-archive-list">
+<div class="edfm-galnet-archive-entry">
+<div class="edfm-galnet-date">17 DEC 3312</div>
+<div class="edfm-galnet-headline">[https://community.elitedangerous.com/galnet/uid/6b23b9a3b29343b37309641c Authorities in Kali Shut Down ‘Revvvolution Party’]</div>
+<div class="edfm-galnet-summary">The protest in support of stunt performer MaxiThrillSeeker55 has been shut down by local authorities. An initiative to smuggle personal weapons, liquor and tobacco into Kolmogorov City was technically successful, with large shipments of restricted goods arriving in the Kali system. MaxiThrillSeeker55 – real name Bobby Tuck – was placed…</div>
+<div class="edfm-galnet-source">[https://community.elitedangerous.com/galnet/uid/6b23b9a3b29343b37309641c Read the official GalNet transmission]</div>
+</div>
 <div class="edfm-galnet-archive-entry">
 <div class="edfm-galnet-date">10 DEC 3312</div>
 <div class="edfm-galnet-headline">[https://community.elitedangerous.com/galnet/uid/6b1a7cd2e3253945b209daf6 Thrillseeker Summons ‘Revvvolution Party’ to Kali System]</div>
@@ -95,12 +101,6 @@ This is current wikitext only; no revision history, user database, logs, deleted
 <div class="edfm-galnet-summary">Faulcon DeLacy has announced the first major revision of the Anaconda ship model since its introduction in 2856. Expanding on its predecessor’s multi-purpose capabilities, the Anaconda Mk II prioritises exceptional versatility and was described as “one of our finest large ships” by Chief of Design Frank Endis: “We took the opportunity…</div>
 <div class="edfm-galnet-source">[https://community.elitedangerous.com/galnet/uid/6ad646dc0512eccb7b067f64 Read the official GalNet transmission]</div>
 </div>
-<div class="edfm-galnet-archive-entry">
-<div class="edfm-galnet-date">15 OCT 3312</div>
-<div class="edfm-galnet-headline">[https://community.elitedangerous.com/galnet/uid/6ad0940d0869dac50b014566 Brewer Corp Jump Satellite Initiative Hailed a Success]</div>
-<div class="edfm-galnet-summary">Independent pilots rallied to provide Brewer Corp with the necessary commodities to release its new 'jump satellites' on schedule. The hardware - a highly modified version of the nav beacon - emits a signal which fleet carrier computers can target, avoiding bottlenecks in systems where no planetary bodies are present. "We're extremely…</div>
-<div class="edfm-galnet-source">[https://community.elitedangerous.com/galnet/uid/6ad0940d0869dac50b014566 Read the official GalNet transmission]</div>
 </div>
-</div>
-<div class="edfm-galnet-footer">Source: Official GalNet / Frontier Developments. Cached locally; last checked 17 Dec 2026 07:00 UTC.</div>
+<div class="edfm-galnet-footer">Source: Official GalNet / Frontier Developments. Cached locally; last checked 18 Dec 2026 07:00 UTC.</div>
 </div></includeonly>
