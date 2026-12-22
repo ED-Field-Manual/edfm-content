@@ -1,5 +1,5 @@
 {
-  "exported_at_utc": "December 21, 2026 at 07:00:30 UTC",
+  "exported_at_utc": "December 22, 2026 at 07:00:29 UTC",
   "source_api": "https://edfieldmanual.com/api.php",
   "export_type": "current public wikitext only",
   "excluded": [
@@ -2397,8 +2397,8 @@
       "title": "Passenger Cabin",
       "ns": 0,
       "pageid": 553,
-      "rev_id": 4460,
-      "timestamp": "2026-09-16T13:29:52Z",
+      "rev_id": 11875,
+      "timestamp": "2026-12-21T16:20:28Z",
       "fullurl": "https://edfieldmanual.com/wiki/Passenger_Cabin",
       "path": "pages/Main/Passenger Cabin.wiki"
     },
@@ -5304,8 +5304,8 @@
       "title": "Template:GalNet Archive",
       "ns": 10,
       "pageid": 736,
-      "rev_id": 11846,
-      "timestamp": "2026-12-21T07:00:02Z",
+      "rev_id": 11920,
+      "timestamp": "2026-12-22T07:00:02Z",
       "fullurl": "https://edfieldmanual.com/wiki/Template:GalNet_Archive",
       "path": "pages/Template/Template__GalNet Archive.wiki"
     },
@@ -5367,8 +5367,8 @@
       "title": "Template:Homepage Recent Updates",
       "ns": 10,
       "pageid": 738,
-      "rev_id": 10577,
-      "timestamp": "2026-12-03T17:51:51Z",
+      "rev_id": 11877,
+      "timestamp": "2026-12-21T16:55:58Z",
       "fullurl": "https://edfieldmanual.com/wiki/Template:Homepage_Recent_Updates",
       "path": "pages/Template/Template__Homepage Recent Updates.wiki"
     },

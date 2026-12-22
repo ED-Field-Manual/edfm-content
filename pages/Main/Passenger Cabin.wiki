@@ -3,8 +3,8 @@ EDFM current-content archive export.
 Title: Passenger Cabin
 Namespace: 0
 Page ID: 553
-Revision ID: 4460
-Timestamp: 2026-09-16T13:29:52Z
+Revision ID: 11875
+Timestamp: 2026-12-21T16:20:28Z
 Source URL: https://edfieldmanual.com/wiki/Passenger_Cabin
 This is current wikitext only; no revision history, user database, logs, deleted pages, or private data are included.
 -->
@@ -69,6 +69,12 @@ Standard cabins have the same fixed mass progression within their available clas
 Passenger cabins fit ordinary optional compartments of the same class or larger. Installing a smaller cabin in an oversized compartment does not increase its seat count. They cannot be installed in Military Compartments.
 
 Luxury cabins have an additional hull restriction. Only the Saud Kruger Dolphin, Orca, and Beluga Liner can install them; other ships remain limited to Economy, Business, and First Class accommodation.
+
+== Mk II cabins ==
+
+Current Live includes ship-specific Mk II Economy and Business Passenger Cabins introduced with the Lynx Highliner. They provide 50% more seats than the corresponding standard cabin while retaining the same class and mass, but they can only be fitted to the Lynx.<ref name="frontier" />
+
+Mk II cabins are separate module variants rather than Engineering modifications. There are no Mk II First Class or Luxury cabins, and the Mk II equipment line is not present in Legacy.
 
 == Passenger occupancy ==
 
