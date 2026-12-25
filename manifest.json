@@ -1,5 +1,5 @@
 {
-  "exported_at_utc": "December 24, 2026 at 07:00:29 UTC",
+  "exported_at_utc": "December 25, 2026 at 07:00:29 UTC",
   "source_api": "https://edfieldmanual.com/api.php",
   "export_type": "current public wikitext only",
   "excluded": [
@@ -24,7 +24,7 @@
     "14": "Category",
     "828": "Module"
   },
-  "page_count": 984,
+  "page_count": 985,
   "pages": [
     {
       "title": "AX Missile Rack",
@@ -4347,6 +4347,15 @@
       "path": "pages/File/File__Frontier News - elite-dangerous-august-dev-log-2026.jpg.wiki"
     },
     {
+      "title": "File:Frontier News - elite-dangerous-december-dev-log-2026-look-back-year-us.jpg",
+      "ns": 6,
+      "pageid": 1015,
+      "rev_id": 12070,
+      "timestamp": "2026-12-24T09:17:05Z",
+      "fullurl": "https://edfieldmanual.com/wiki/File:Frontier_News_-_elite-dangerous-december-dev-log-2026-look-back-year-us.jpg",
+      "path": "pages/File/File__Frontier News - elite-dangerous-december-dev-log-2026-look-back-year-us.jpg.wiki"
+    },
+    {
       "title": "File:Frontier News - elite-dangerous-july-dev-log-2026.jpg",
       "ns": 6,
       "pageid": 292,
@@ -5286,8 +5295,8 @@
       "title": "Template:Frontier News",
       "ns": 10,
       "pageid": 296,
-      "rev_id": 11061,
-      "timestamp": "2026-12-10T09:17:06Z",
+      "rev_id": 12071,
+      "timestamp": "2026-12-24T09:17:06Z",
       "fullurl": "https://edfieldmanual.com/wiki/Template:Frontier_News",
       "path": "pages/Template/Template__Frontier News.wiki"
     },
@@ -5304,8 +5313,8 @@
       "title": "Template:GalNet Archive",
       "ns": 10,
       "pageid": 736,
-      "rev_id": 12063,
-      "timestamp": "2026-12-24T06:40:02Z",
+      "rev_id": 12137,
+      "timestamp": "2026-12-25T07:00:02Z",
       "fullurl": "https://edfieldmanual.com/wiki/Template:GalNet_Archive",
       "path": "pages/Template/Template__GalNet Archive.wiki"
     },

@@ -3,8 +3,8 @@ EDFM current-content archive export.
 Title: Template:Frontier News
 Namespace: 10
 Page ID: 296
-Revision ID: 11061
-Timestamp: 2026-12-10T09:17:06Z
+Revision ID: 12071
+Timestamp: 2026-12-24T09:17:06Z
 Source URL: https://edfieldmanual.com/wiki/Template:Frontier_News
 This is current wikitext only; no revision history, user database, logs, deleted pages, or private data are included.
 -->
@@ -12,6 +12,14 @@ This is current wikitext only; no revision history, user database, logs, deleted
 <noinclude>This template is generated automatically by the Frontier news updater. Manual edits will be replaced.</noinclude><includeonly><div class="edfm-home-news edfm-frontier-news">
 <div class="edfm-news-feature-grid">
 <div class="edfm-news-card edfm-news-card-primary">
+<div class="edfm-news-card-art edfm-news-card-art-image">[[File:Frontier News - elite-dangerous-december-dev-log-2026-look-back-year-us.jpg|640px|frameless|alt=Elite Dangerous: December Dev Log 2026 | Look Back on the Year with Us!]]</div>
+<div class="edfm-news-card-body">
+<div class="edfm-news-meta">23 Dec 2026 · Frontier Developments</div>
+<div class="edfm-news-title">[https://www.elitedangerous.com/news/elite-dangerous-december-dev-log-2026-look-back-year-us Elite Dangerous: December Dev Log 2026 | Look Back on the Year with Us!]</div>
+<div class="edfm-news-summary">We're looking back at 2026's biggest new additions to the galaxy, a year of new gameplay, new ships and new ways to engage with the universe around you.</div>
+</div>
+</div>
+<div class="edfm-news-card">
 <div class="edfm-news-card-art edfm-news-card-art-image">[[File:Frontier News - copperhead-available-now-arx-early-access.jpg|640px|frameless|alt=Copperhead – Available Now Via ARX Early Access ]]</div>
 <div class="edfm-news-card-body">
 <div class="edfm-news-meta">9 Dec 2026 · Frontier Developments</div>
@@ -25,14 +33,6 @@ This is current wikitext only; no revision history, user database, logs, deleted
 <div class="edfm-news-meta">4 Dec 2026 · Frontier Developments</div>
 <div class="edfm-news-title">[https://www.elitedangerous.com/news/sneak-first-look-faulcon-delacys-copperhead Sneak a First Look at Faulcon DeLacy's Copperhead]</div>
 <div class="edfm-news-summary">Blend with the shadows and conceal your wares. Coming to ARX Early Access later this month!</div>
-</div>
-</div>
-<div class="edfm-news-card">
-<div class="edfm-news-card-art edfm-news-card-art-image">[[File:Frontier News - elite-dangerous-november-dev-log-2026-copperhead-first-visuals-law-dis.jpg|640px|frameless|alt=Elite Dangerous: November Dev Log 2026 | Copperhead & First Visuals of Law & Disorder]]</div>
-<div class="edfm-news-card-body">
-<div class="edfm-news-meta">26 Nov 2026 · Frontier Developments</div>
-<div class="edfm-news-title">[https://www.elitedangerous.com/news/elite-dangerous-november-dev-log-2026-copperhead-first-visuals-law-disorder Elite Dangerous: November Dev Log 2026 | Copperhead & First Visuals of Law & Disorder]</div>
-<div class="edfm-news-summary">Welcome to November's Dev Log. We've got lots to pack into this one, including your first look at some of the new UI bringing Law & Disorder to the galaxy on 9 December.</div>
 </div>
 </div>
 </div>
