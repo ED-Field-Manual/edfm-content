@@ -1,5 +1,5 @@
 {
-  "exported_at_utc": "December 28, 2026 at 07:00:18 UTC",
+  "exported_at_utc": "December 29, 2026 at 07:00:30 UTC",
   "source_api": "https://edfieldmanual.com/api.php",
   "export_type": "current public wikitext only",
   "excluded": [
@@ -5313,8 +5313,8 @@
       "title": "Template:GalNet Archive",
       "ns": 10,
       "pageid": 736,
-      "rev_id": 12352,
-      "timestamp": "2026-12-28T07:00:02Z",
+      "rev_id": 12424,
+      "timestamp": "2026-12-29T07:00:02Z",
       "fullurl": "https://edfieldmanual.com/wiki/Template:GalNet_Archive",
       "path": "pages/Template/Template__GalNet Archive.wiki"
     },
